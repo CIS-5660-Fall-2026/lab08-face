@@ -1,3 +1,7 @@
+# SUBMISSION:
+Team: Mark Melkumyan
+Shadertoy: https://www.shadertoy.com/view/7fXfz7
+
 # Lab 08 - Procedural Face
 
 Let's practice parameterization! We'll be starting with an oh-so-beautiful gingerbread man face that looks like this:
